@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact – Repair is Us</title>
+    <meta name="description" content="Contact Repair is Us for a fast repair quote or to schedule service." />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="/">
+          <span class="logo">R</span>
+          <span>Repair is Us</span>
+        </a>
+        <nav>
+          <ul>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1>Contact Us</h1>
+        <p class="muted">Tell us what needs fixing. We’ll get back within one business day.</p>
+        <div class="grid" style="grid-template-columns: 1.1fr 0.9fr;">
+          <div class="card">
+            <form action="mailto:info@repairisus.com" method="post" enctype="text/plain">
+              <label>
+                Name
+                <input name="name" required placeholder="Your name" />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" required placeholder="you@example.com" />
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="phone" placeholder="(555) 555-5555" />
+              </label>
+              <label>
+                Service Category
+                <select name="category">
+                  <option>Appliance Repair</option>
+                  <option>Electronics & Mobile</option>
+                  <option>Computer Repair</option>
+                  <option>HVAC & Air</option>
+                  <option>Plumbing & Electrical</option>
+                  <option>Auto Repair</option>
+                </select>
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="What happened? Make/model, symptoms, and your location."></textarea>
+              </label>
+              <button class="btn" type="submit">Send</button>
+            </form>
+          </div>
+          <div class="card">
+            <h3>Repair is Us</h3>
+            <p class="muted">Serving your area • Mon–Sat 8am–6pm</p>
+            <p>Email: <a href="mailto:info@repairisus.com">info@repairisus.com</a><br/>Phone: <a href="tel:+15551234567">(555) 123‑4567</a></p>
+            <img alt="Workshop" src="https://placehold.co/640x420?text=Repair+Workshop" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <small>© <span data-year></span> Repair is Us. All rights reserved.</small>
+      </div>
+    </footer>
+    <script src="/js/main.js"></script>
+  </body>
+  </html>
