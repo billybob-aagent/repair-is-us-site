@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Services – Repair is Us</title>
     <meta name="description" content="Explore Repair is Us services: appliances, electronics, computers, HVAC, plumbing, electrical, and auto." />
+    <script>
+      tailwind = { config: { corePlugins: { preflight: false } } };
+      window.tailwind = window.tailwind || {}; window.tailwind.config = { corePlugins: { preflight: false } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -17,7 +22,7 @@
         <nav>
           <button id="menuToggle" class="menu-toggle">Menu</button>
           <ul>
-            <li><a href="directory.html">Directory</a></li>
+            <li><a href="directory.html">Find a Pro</a></li>
             <li><a href="how-it-works.html">How It Works</a></li>
             <li><a href="shop.html">Shop</a></li>
             <li><a href="blog.html">Blog</a></li>
@@ -66,6 +71,62 @@
         </form>
       </div>
     </footer>
+
+    <!-- Booking Modal (Tailwind) -->
+    <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60">
+      <div class="bg-white text-slate-900 rounded-xl w-[92vw] max-w-lg p-6 shadow-xl">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-lg font-semibold">Book a Repair</h3>
+          <button type="button" class="text-slate-500 hover:text-slate-700" data-close-booking>✕</button>
+        </div>
+        <form id="bookingForm" class="grid gap-3">
+          <div>
+            <label class="block text-sm mb-1">Name</label>
+            <input class="w-full border rounded-md px-3 py-2" placeholder="Your name" required />
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-sm mb-1">Email</label>
+              <input type="email" class="w-full border rounded-md px-3 py-2" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label class="block text-sm mb-1">Phone</label>
+              <input type="tel" class="w-full border rounded-md px-3 py-2" placeholder="(555) 555-5555" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Category</label>
+            <select id="bookingCategory" class="w-full border rounded-md px-3 py-2">
+              <option>Appliance Repair</option>
+              <option>Electronics & Mobile</option>
+              <option>Computer Repair</option>
+              <option>HVAC & Air</option>
+              <option>Plumbing & Electrical</option>
+              <option>Auto Repair</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-sm mb-1">Preferred Date</label>
+              <input type="date" class="w-full border rounded-md px-3 py-2" />
+            </div>
+            <div>
+              <label class="block text-sm mb-1">Preferred Time</label>
+              <input type="time" class="w-full border rounded-md px-3 py-2" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Details</label>
+            <textarea class="w-full border rounded-md px-3 py-2" rows="4" placeholder="Describe the issue"></textarea>
+          </div>
+          <div class="flex items-center justify-end gap-2 mt-2">
+            <button type="button" class="px-4 py-2 rounded-md border" data-close-booking>Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-md bg-blue-600 text-white">Request Booking</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <script src="js/main.js"></script>
   </body>
   </html>
