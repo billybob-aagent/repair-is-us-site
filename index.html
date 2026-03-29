@@ -10,15 +10,20 @@
   <body>
     <header>
       <div class="container nav">
-        <a class="brand" href="/">
+        <a class="brand" href="index.html">
           <span class="logo">R</span>
           <span>Repair is Us</span>
         </a>
         <nav>
+          <button id="menuToggle" class="menu-toggle">Menu</button>
           <ul>
-            <li><a href="/services.html">Services</a></li>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/contact.html">Contact</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
       </div>
@@ -30,7 +35,19 @@
           <div>
             <h1>Fast, reliable repairs. One trusted team.</h1>
             <p>From appliances and electronics to HVAC, plumbing, electrical, and auto—get expert help today.</p>
-            <a class="cta" href="/contact.html">Request a Quote</a>
+            <form data-search class="search-bar" action="directory.html">
+              <input name="q" placeholder="What needs fixing? e.g., fridge not cooling" />
+              <select name="category">
+                <option value="">All categories</option>
+                <option>Appliance Repair</option>
+                <option>Electronics & Mobile</option>
+                <option>Computer Repair</option>
+                <option>HVAC & Air</option>
+                <option>Plumbing & Electrical</option>
+                <option>Auto Repair</option>
+              </select>
+              <button class="btn" type="submit">Find a Pro</button>
+            </form>
           </div>
           <div class="card">
             <img alt="Technician repairing equipment" src="https://placehold.co/800x520?text=Repair+is+Us" />
@@ -69,18 +86,35 @@
           <div class="card">
             <h2 class="section-title">Need help now?</h2>
             <p class="muted">Tell us what broke—we’ll match you with the right technician.</p>
-            <a class="cta" href="/contact.html">Contact Us</a>
+            <a class="cta" href="contact.html">Contact Us</a>
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <div class="container">
-        <small>© <span data-year></span> Repair is Us. All rights reserved.</small>
+      <div class="container footer-grid">
+        <div>
+          <small>© <span data-year></span> Repair is Us. All rights reserved.</small>
+          <div class="social" style="margin-top:10px;">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+          </div>
+          <div style="margin-top:10px;">
+            <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+          </div>
+        </div>
+        <form class="newsletter" onsubmit="alert('Thanks! (placeholder)'); return false;">
+          <label><strong>Get maintenance tips</strong></label>
+          <div class="search-bar">
+            <input type="email" placeholder="you@example.com" required />
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+        </form>
       </div>
     </footer>
 
-    <script src="/js/main.js"></script>
+    <script src="js/main.js"></script>
   </body>
   </html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Directory – Repair is Us</title>
+    <meta name="description" content="Find repair professionals by category and location." />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="logo">R</span>
+          <span>Repair is Us</span>
+        </a>
+        <nav>
+          <button id="menuToggle" class="menu-toggle">Menu</button>
+          <ul>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1>Find a repair professional</h1>
+        <form data-search class="grid" style="grid-template-columns: 2fr 1fr 1fr auto; align-items: end;">
+          <label>Problem or keyword<input name="q" placeholder="e.g., leaking sink" /></label>
+          <label>Category
+            <select name="category">
+              <option value="">All categories</option>
+              <option>Appliance Repair</option>
+              <option>Electronics & Mobile</option>
+              <option>Computer Repair</option>
+              <option>HVAC & Air</option>
+              <option>Plumbing & Electrical</option>
+              <option>Auto Repair</option>
+            </select>
+          </label>
+          <label>Location<input name="location" placeholder="City or ZIP" /></label>
+          <button class="btn" type="submit">Search</button>
+        </form>
+      </section>
+
+      <section>
+        <h2 class="section-title">Results</h2>
+        <div id="results" class="grid">
+          <div class="card">
+            <h3>FixRight Appliances</h3>
+            <p class="muted">Appliance Repair • 4.9 ★ (210)</p>
+            <p class="muted">“Same‑day fridge repair specialists.”</p>
+            <a class="cta" href="contact.html">Book Now</a>
+          </div>
+          <div class="card">
+            <h3>AirCare HVAC</h3>
+            <p class="muted">HVAC & Air • 4.8 ★ (178)</p>
+            <p class="muted">AC not cooling? We’ll get you comfortable fast.</p>
+            <a class="cta" href="contact.html">Book Now</a>
+          </div>
+          <div class="card">
+            <h3>Spark Electric</h3>
+            <p class="muted">Plumbing & Electrical • 4.7 ★ (134)</p>
+            <p class="muted">Outlets, fixtures, and panel diagnostics.</p>
+            <a class="cta" href="contact.html">Book Now</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <small>© <span data-year></span> Repair is Us. All rights reserved.</small>
+          <div class="social" style="margin-top:10px;">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+          </div>
+          <div style="margin-top:10px;">
+            <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+          </div>
+        </div>
+        <form class="newsletter" onsubmit="alert('Thanks! (placeholder)'); return false;">
+          <label><strong>Get maintenance tips</strong></label>
+          <div class="search-bar">
+            <input type="email" placeholder="you@example.com" required />
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+  </html>
